@@ -1,0 +1,25 @@
+# Private to each laptop: never commit these
+config.json
+data.json
+station.key
+phone-link.txt
+station.log
+station.pid
+update-status.json
+tls/
+wallpapers/
+icon-cache/
+lyrics-cache/
+update/
+
+# Python
+.venv/
+__pycache__/
+*.pyc
+
+# Release builds (uploaded to GitHub Releases, not committed)
+dist/
+
+# Never: your release signing key lives outside the project (%USERPROFILE%\.deskdock\)
+*.key
+*.pem

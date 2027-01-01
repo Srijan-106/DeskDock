@@ -25,7 +25,7 @@ from pathlib import Path
 
 REPO = "Srijan-106/DeskDock"
 # The author's release key (public half). Set by `tools/make_release.py --init-key`; updates are refused while empty.
-RELEASE_PUBLIC_KEY = ""
+RELEASE_PUBLIC_KEY = "tuXcEl0LR/a3GbO5Xp+3UrqSNMBj7xlEPm7RamxcVbQ="
 
 BASE = Path(__file__).resolve().parent
 if BASE.name == "update":               # running as the copy in update/ (see start_install)

@@ -2387,7 +2387,7 @@ async def media_loop():
 @asynccontextmanager
 async def lifespan(app):
     global client
-    client = httpx.AsyncClient(timeout=8, headers={"User-Agent": "DeskDock/1.0 (personal desk dashboard; github.com/Srijan-106/desk-dock)"})
+    client = httpx.AsyncClient(timeout=8, headers={"User-Agent": "DeskDock/1.0 (personal desk dashboard; github.com/Srijan-106/DeskDock)"})
     await media.init()
     tasks = [asyncio.create_task(media_loop()), asyncio.create_task(stats_loop()),
              asyncio.create_task(link_loop(LINK_LINES)),

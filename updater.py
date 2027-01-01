@@ -23,7 +23,7 @@ import urllib.request
 import zipfile
 from pathlib import Path
 
-REPO = "Srijan-106/desk-dock"
+REPO = "Srijan-106/DeskDock"
 # The author's release key (public half). Set by `tools/make_release.py --init-key`; updates are refused while empty.
 RELEASE_PUBLIC_KEY = ""
 

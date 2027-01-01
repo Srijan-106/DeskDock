@@ -19,7 +19,7 @@ Never push from the folder your station runs in. It has your key, certificate an
    git status
    git commit -m "Desk Dock 1.0.0"
    git branch -M main
-   git remote add origin https://github.com/Srijan-106/desk-dock.git
+   git remote add origin https://github.com/Srijan-106/DeskDock.git
    git push -u origin main
    ```
    In `git status`, check that no `config.json`, `data.json`, `station.key`, `tls`, `dist` or `.venv` appears.

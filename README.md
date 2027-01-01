@@ -15,7 +15,7 @@ the phone with one tap.
 **What you need:** a Windows 10 or 11 laptop with [Python 3.12 or 3.13](https://www.python.org/downloads/), and an
 Android phone with Chrome (Android 10 or newer recommended) on the same Wi-Fi or on the laptop's hotspot.
 
-**Download:** get the latest `desk-dock-vX.Y.Z.zip` from [Releases](https://github.com/Srijan-106/desk-dock/releases/latest),
+**Download:** get the latest `desk-dock-vX.Y.Z.zip` from [Releases](https://github.com/Srijan-106/DeskDock/releases/latest),
 not the green "Code" button.
 
 **Swipe up or down** to move between the tabs (Home → Deck → Music). Music only appears while something is playing. **Swipe left or right** to change the style inside a tab. The **slider on the right edge** sets the laptop's volume (tap the speaker icon to mute).

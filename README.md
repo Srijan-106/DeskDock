@@ -5,6 +5,9 @@ a record-player music display with live lyrics, and a volume slider. It runs in 
 to install on the phone. The phone and laptop talk over an encrypted connection, and new versions install from
 the phone with one tap.
 
+<img width="1248" height="576" alt="music" src="https://github.com/user-attachments/assets/110956e1-4af0-464e-bc2e-07fb5ae5cf68" />
+
+
 | | |
 |---|---|
 | ![Big clock](docs/screenshots/clock.jpg) | ![Record player](docs/screenshots/music.jpg) |
